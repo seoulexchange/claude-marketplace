@@ -1,0 +1,11 @@
+{
+  "name": "seoulexchange",
+  "owner": { "name": "Seoul Exchange" },
+  "plugins": [
+    {
+      "name": "seoulexchange-shared-memory",
+      "source": "./plugins/seoulexchange-shared-memory",
+      "description": "서울거래 사내 공용 메모리 안내 스킬"
+    }
+  ]
+}
