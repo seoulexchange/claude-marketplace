@@ -1,0 +1,8 @@
+{
+  "name": "seoulexchange-shared-memory",
+  "displayName": "서울거래 공용 메모리",
+  "version": "2026.12.21",
+  "description": "서울거래 사내 공용 메모리 안내 스킬",
+  "author": { "name": "Seoul Exchange" },
+  "license": "UNLICENSED"
+}
