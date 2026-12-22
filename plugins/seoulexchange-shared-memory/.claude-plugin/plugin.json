@@ -1,8 +1,8 @@
 {
   "name": "seoulexchange-shared-memory",
   "displayName": "서울거래 공용 메모리",
-  "version": "2026.12.25",
-  "description": "서울거래 사내 공용 메모리 안내 스킬 (12-25판 시험)",
+  "version": "2026.1222.0",
+  "description": "서울거래 사내 공용 메모리 안내 스킬 (2026-12-22판)",
   "author": { "name": "Seoul Exchange" },
   "license": "UNLICENSED"
 }
